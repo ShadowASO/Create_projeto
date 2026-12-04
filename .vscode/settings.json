@@ -1,0 +1,57 @@
+{
+    // ---------------------------------------------------------------
+    // Aparência do código: fonte monoespaçada, 14 px, entrelinha 1,6
+    // ---------------------------------------------------------------
+    // A primeira fonte instalada da lista é usada. Instale a JetBrains Mono
+    // (ou troque pela sua preferida) para ter o visual mais limpo.
+    "editor.fontFamily": "'JetBrains Mono', 'Fira Code', 'DejaVu Sans Mono', 'Liberation Mono', monospace",
+    "editor.fontSize": 14,
+    // Entrelinha: valores menores que 8 são multiplicados pelo tamanho da fonte.
+    // 1.6 x 14 px = 22,4 px por linha, o espaçamento mais arejado dos blocos de código.
+    "editor.lineHeight": 1.6,
+    "editor.letterSpacing": 0,
+    // Desliga ligaduras (=> != == viram um símbolo só em algumas fontes).
+    "editor.fontLigatures": false,
+    "editor.fontWeight": "normal",
+    // ---------------------------------------------------------------
+    // Indentação e largura de linha, iguais ao código das respostas
+    // ---------------------------------------------------------------
+    "editor.tabSize": 8,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false,
+    // Linha-guia na coluna 100, o limite usado pelo .clang-format.
+    "editor.rulers": [
+        100
+    ],
+    "editor.wordWrap": "off",
+    "editor.guides.indentation": true,
+    // ---------------------------------------------------------------
+    // Formatação automática com o .clang-format da raiz do projeto
+    // ---------------------------------------------------------------
+    "editor.formatOnSave": true,
+    "C_Cpp.formatting": "clangFormat",
+    "C_Cpp.clang_format_style": "file",
+    "C_Cpp.clang_format_fallbackStyle": "none",
+    "[cpp]": {
+        "editor.defaultFormatter": "ms-vscode.cpptools"
+    },
+    "[c]": {
+        "editor.defaultFormatter": "ms-vscode.cpptools"
+    },
+    // ---------------------------------------------------------------
+    // Arquivos
+    // ---------------------------------------------------------------
+    "files.encoding": "utf8",
+    "files.eol": "\n",
+    "files.trimTrailingWhitespace": true,
+    "files.insertFinalNewline": true,
+    "files.trimFinalNewlines": true,
+    "files.associations": {
+        "*.hpp": "cpp"
+    },
+    // ---------------------------------------------------------------
+    // IntelliSense: mesmo padrão C++ do projeto (std::print exige C++23)
+    // ---------------------------------------------------------------
+    "C_Cpp.default.cppStandard": "c++23",
+    "C_Cpp.default.compileCommands": "${workspaceFolder}/build-installed/compile_commands.json"
+}

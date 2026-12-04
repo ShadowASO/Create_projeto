@@ -1,0 +1,7 @@
+/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/Create_projeto.dir
+/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/edit_cache.dir
+/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/rebuild_cache.dir
+/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/list_install_components.dir
+/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/install.dir
+/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/install/local.dir
+/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/install/strip.dir

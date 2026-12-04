@@ -1,0 +1,68 @@
+[
+{
+  "directory": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build",
+  "command": "/usr/bin/g++-15 -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/include -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/generated -g -std=c++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/Create_projeto.dir/src/main.cpp.o -c /run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/main.cpp",
+  "file": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/main.cpp",
+  "output": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/Create_projeto.dir/src/main.cpp.o"
+},
+{
+  "directory": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build",
+  "command": "/usr/bin/g++-15 -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/include -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/generated -g -std=c++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/Create_projeto.dir/src/cli.cpp.o -c /run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/cli.cpp",
+  "file": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/cli.cpp",
+  "output": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/Create_projeto.dir/src/cli.cpp.o"
+},
+{
+  "directory": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build",
+  "command": "/usr/bin/g++-15 -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/include -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/generated -g -std=c++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/Create_projeto.dir/src/project.cpp.o -c /run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/project.cpp",
+  "file": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/project.cpp",
+  "output": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/Create_projeto.dir/src/project.cpp.o"
+},
+{
+  "directory": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build",
+  "command": "/usr/bin/g++-15 -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/include -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/generated -g -std=c++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/Create_projeto.dir/src/config_file.cpp.o -c /run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/config_file.cpp",
+  "file": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/config_file.cpp",
+  "output": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/Create_projeto.dir/src/config_file.cpp.o"
+},
+{
+  "directory": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build",
+  "command": "/usr/bin/g++-15 -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/include -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/generated -g -std=c++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/Create_projeto.dir/src/package_manager.cpp.o -c /run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/package_manager.cpp",
+  "file": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/package_manager.cpp",
+  "output": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/Create_projeto.dir/src/package_manager.cpp.o"
+},
+{
+  "directory": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build",
+  "command": "/usr/bin/g++-15 -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/include -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/generated -g -std=c++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/Create_projeto.dir/src/templates.cpp.o -c /run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/templates.cpp",
+  "file": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/templates.cpp",
+  "output": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/Create_projeto.dir/src/templates.cpp.o"
+},
+{
+  "directory": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build",
+  "command": "/usr/bin/g++-15 -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/include -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/generated -g -std=c++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/Create_projeto.dir/src/cmake_support.cpp.o -c /run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/cmake_support.cpp",
+  "file": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/cmake_support.cpp",
+  "output": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/Create_projeto.dir/src/cmake_support.cpp.o"
+},
+{
+  "directory": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build",
+  "command": "/usr/bin/g++-15 -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/include -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/generated -g -std=c++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/Create_projeto.dir/src/vscode.cpp.o -c /run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/vscode.cpp",
+  "file": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/vscode.cpp",
+  "output": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/Create_projeto.dir/src/vscode.cpp.o"
+},
+{
+  "directory": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build",
+  "command": "/usr/bin/g++-15 -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/include -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/generated -g -std=c++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/Create_projeto.dir/src/build.cpp.o -c /run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/build.cpp",
+  "file": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/build.cpp",
+  "output": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/Create_projeto.dir/src/build.cpp.o"
+},
+{
+  "directory": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build",
+  "command": "/usr/bin/g++-15 -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/include -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/generated -g -std=c++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/Create_projeto.dir/src/cmake_file_api.cpp.o -c /run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/cmake_file_api.cpp",
+  "file": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/cmake_file_api.cpp",
+  "output": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/Create_projeto.dir/src/cmake_file_api.cpp.o"
+},
+{
+  "directory": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build",
+  "command": "/usr/bin/g++-15 -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/include -I/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/generated -g -std=c++23 -Wall -Wextra -Wpedantic -Wshadow -Wconversion -o CMakeFiles/Create_projeto.dir/src/util.cpp.o -c /run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/util.cpp",
+  "file": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/src/util.cpp",
+  "output": "/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/Create_projeto.dir/src/util.cpp.o"
+}
+]

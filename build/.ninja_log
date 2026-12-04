@@ -1,0 +1,15 @@
+# ninja log v7
+1	7	1796417885794678293	/run/media/aldenor/Dados-01/Desenvolvimento/Web-desenvolvimento/Projetos/Claude/Tools/Create_projeto/build/CMakeFiles/cmake.verify_globs	b052a7ddcb9c2fb2
+9	1222	1796417885803528841	CMakeFiles/Create_projeto.dir/src/config_file.cpp.o	7ac6914f7ea1c6e8
+8	724	1796417885801678231	CMakeFiles/Create_projeto.dir/src/main.cpp.o	c4401c6b7fb9eb97
+2089	3877	1795743505210391594	CMakeFiles/Create_projeto.dir/src/operations.cpp.o	37bbc967f6b15239
+9	2638	1796417885803945988	CMakeFiles/Create_projeto.dir/src/templates.cpp.o	bf21eed1946d0e47
+8	3023	1796417885803261722	CMakeFiles/Create_projeto.dir/src/project.cpp.o	3f385a6d18eed1b8
+9	3146	1796417885804248256	CMakeFiles/Create_projeto.dir/src/vscode.cpp.o	be3c72ad1cfba027
+3146	3188	1796417888939866794	Create_projeto	5f5494dc346e7861
+10	412	1796417885804726983	CMakeFiles/Create_projeto.dir/src/util.cpp.o	723bdaec5de71476
+9	581	1796417885804087047	CMakeFiles/Create_projeto.dir/src/cmake_support.cpp.o	44b18f6689ed7f27
+9	1480	1796417885804390215	CMakeFiles/Create_projeto.dir/src/build.cpp.o	71bc173fcd2b853
+8	1633	1796417885803061963	CMakeFiles/Create_projeto.dir/src/cli.cpp.o	698c117ed4591c73
+10	1841	1796417885804560514	CMakeFiles/Create_projeto.dir/src/cmake_file_api.cpp.o	7deb82c0e91f7e8a
+9	3124	1796417885803685080	CMakeFiles/Create_projeto.dir/src/package_manager.cpp.o	2a0d6180b4c965c7

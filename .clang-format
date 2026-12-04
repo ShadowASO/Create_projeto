@@ -1,0 +1,66 @@
+# Estilo de formatação do Create_projeto e dos projetos que ele cria.
+# Usado pelo VS Code ao salvar (C_Cpp.clang_format_style = file) e por
+# "clang-format -i arquivo". Vale para C e C++. Requer clang-format 14 ou superior.
+---
+Language: Cpp
+BasedOnStyle: LLVM
+
+# Largura e indentação (régua do VS Code na coluna 100)
+ColumnLimit: 100
+IndentWidth: 8
+TabWidth: 8
+UseTab: Never
+ContinuationIndentWidth: 8
+AccessModifierOffset: -4
+IndentCaseLabels: true
+NamespaceIndentation: All
+
+# Chaves: funções, classes e namespaces na linha seguinte; if/for/while na mesma
+# linha; else e catch na linha seguinte ao "}".
+BreakBeforeBraces: Custom
+BraceWrapping:
+  AfterFunction: true
+  AfterClass: false
+  AfterStruct: false
+  AfterEnum: false
+  AfterUnion: false
+  AfterNamespace: false
+  AfterControlStatement: Never
+  AfterCaseLabel: false
+  AfterExternBlock: false
+  BeforeElse: true
+  BeforeCatch: true
+  BeforeLambdaBody: false
+  BeforeWhile: false
+  SplitEmptyFunction: false
+  SplitEmptyRecord: false
+  SplitEmptyNamespace: false
+
+# Linhas curtas
+AllowShortFunctionsOnASingleLine: Inline
+AllowShortIfStatementsOnASingleLine: Never
+AllowShortLoopsOnASingleLine: false
+AllowShortBlocksOnASingleLine: Empty
+AllowShortLambdasOnASingleLine: All
+
+# Ponteiros, templates e argumentos
+PointerAlignment: Left
+ReferenceAlignment: Pointer
+AlwaysBreakTemplateDeclarations: Yes
+BinPackArguments: true
+BinPackParameters: true
+AllowAllParametersOfDeclarationOnNextLine: true
+BreakConstructorInitializers: BeforeColon
+PackConstructorInitializers: NextLine
+Cpp11BracedListStyle: true
+
+# Includes: mantém os blocos como estão, ordenando dentro de cada um
+SortIncludes: CaseSensitive
+IncludeBlocks: Preserve
+
+# Comentários e espaços
+ReflowComments: true
+SpacesBeforeTrailingComments: 1
+FixNamespaceComments: true
+MaxEmptyLinesToKeep: 1
+KeepEmptyLinesAtTheStartOfBlocks: false
